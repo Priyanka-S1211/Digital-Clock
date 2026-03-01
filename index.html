@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimal-Digital-Clock</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(66, 61, 72);
+        }
+
+        main {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #container {
+            width: 300px;
+            height: 170px;
+            box-shadow: 0 0 15px 3px rgb(43, 39, 48, 0.9);
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+        }
+
+        #timings {
+            position: relative;
+        }
+
+        #subDiv2 {
+            font-size: 20px;
+            margin: 0px 20px 0 0;
+        }
+
+        button {
+            margin: 20px 0 0 0;
+            padding: 10px;
+            background-color: rgb(55, 50, 61);
+            border: none;
+            border-radius: 10px;
+            font-family: cursive;
+            cursor: pointer;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            transition: 0.2s;
+        }
+
+        .DayDate {
+            font-size: 20px;
+            margin-top: 130px;
+            position: absolute;
+        }
+
+        #timings span {
+            font-size: 20px;
+            vertical-align: top;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <div id="container">
+            <div id="timings">00 : 00 : 00 <span id="AMPM">AM</pre>
+            </div>
+            <pre class="DayDate">Month, day date</pre>
+        </div>
+        <button id="btn">Switch to 12 hour format</button>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
